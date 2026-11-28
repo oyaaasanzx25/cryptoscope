@@ -168,7 +168,7 @@ footer{padding:20px 16px}
 .sidebar .search{order:4;flex-basis:100%;max-width:none}
 .sidebar .top-actions{gap:9px}
 }
-/* --- Redesign DailyCoinDrip 26 Nov 2026 — portal (cryptoscope-1.html); homepage (index.html) TIDAK diubah. Layout ala DailyCoinDrip: header pill biru + jam UTC + Sync Feeds, strip Top Performers 5 koin + S&P/Nasdaq, pill filter + search, grid berita kartu gambar, sidebar Reddit Buzz. Semua id/fitur/JS lama dipertahankan; judul kembali sans (bukan serif editorial). --- */
+/* --- Redesign DailyCoinDrip 26 Nov 2026 — portal (cryptoscope-1.html); homepage (index.html) TIDAK diubah. Layout ala DailyCoinDrip: header pill biru + jam UTC + Sync Feeds, strip Top Performers 5 koin + S&P/Nasdaq, pill filter + search, grid berita kartu gambar full-width. Semua id/fitur/JS lama dipertahankan; judul kembali sans (bukan serif editorial). --- */
 :root{--dcd-blue:#2563eb;--dcd-blue2:#3b82f6;--dcd-green:#22c55e;--dcd-red:#ef4444}
 :root:not([data-theme="light"]){--bg:#0a0e1a;--paper:#111828;--panel:#121829;--panel2:#0d1322;--line:#1e2638;--ink:#f1f5fb;--muted:#8b98ad}
 h1,h2,h3,.panel-head b,.news-item b,.analysis-body h4,.quick-card b{font-family:Arial,sans-serif}
@@ -217,7 +217,7 @@ h1,h2,h3,.panel-head b,.news-item b,.analysis-body h4,.quick-card b{font-family:
 .filter-search input{padding:10px 12px 10px 38px;border-radius:9999px;font-size:12px}
 .filter-search span{top:7px;left:13px;font-size:15px}
 @media(max-width:650px){.cat-filters{flex-wrap:wrap;overflow:visible}.filter-search{flex:1 1 100%;max-width:none;margin-left:0}}
-.portal-layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start}
+.portal-layout{display:block}
 .portal-grid-panel{background:transparent;border:0;overflow:visible}
 #catNewsList{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 #catNewsList .cat-news-item{display:flex;flex-direction:column;gap:0;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:linear-gradient(180deg,var(--panel),var(--panel2));align-items:stretch}
@@ -232,24 +232,8 @@ h1,h2,h3,.panel-head b,.news-item b,.analysis-body h4,.quick-card b{font-family:
 .card-chip-cat{color:#bfdbfe;border-color:rgba(147,197,253,.55)}
 #catNewsList .portal-more{grid-column:1/-1}
 #catNewsList .cat-empty{grid-column:1/-1}
-@media(max-width:1200px){#catNewsList{grid-template-columns:repeat(2,minmax(0,1fr))}.portal-layout{grid-template-columns:minmax(0,1fr) 280px}}
-@media(max-width:950px){.portal-layout{grid-template-columns:1fr}.reddit-panel{position:static}}
+@media(max-width:1200px){#catNewsList{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){#catNewsList{grid-template-columns:1fr}#portal .section-head h3{font-size:24px}}
-.reddit-panel{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:sticky;top:76px}
-.buzz-head{display:flex;align-items:center;gap:9px;margin-bottom:12px;flex-wrap:wrap}
-.buzz-ico{width:26px;height:26px;border-radius:50%;background:#ff4500;color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;flex-shrink:0}
-.buzz-head b{font-size:16px;font-weight:800}
-.buzz-head small{margin-left:auto;font-size:11px;color:var(--muted)}
-.buzz-item{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
-.buzz-rank{font-size:20px;font-weight:800;color:var(--muted);line-height:1.2;flex-shrink:0;width:22px;text-align:center}
-.buzz-body{min-width:0}
-.buzz-title{display:block;font-size:13px;font-weight:600;line-height:1.4;color:var(--ink)}
-.buzz-title:hover{color:var(--dcd-blue2)}
-.buzz-meta{font-size:11px;color:var(--muted);margin-top:5px}
-.buzz-sub{display:inline-block;background:rgba(59,130,246,.14);border:1px solid rgba(59,130,246,.35);color:#93c5fd;font-size:10px;font-weight:700;padding:2px 7px;border-radius:9999px;margin-right:6px}
-.buzz-empty{font-size:12px;color:var(--muted);line-height:1.6;padding:8px 0}
-.buzz-empty a{color:var(--dcd-blue2);font-weight:700}
-.buzz-more{display:block;text-align:center;font-size:12px;font-weight:700;color:var(--dcd-blue2);padding-top:12px}
 
 </style>
 </head>
@@ -368,11 +352,6 @@ h1,h2,h3,.panel-head b,.news-item b,.analysis-body h4,.quick-card b{font-family:
     </div>
     <div class="portal-layout">
     <div class="panel portal-grid-panel"><div class="news-list" id="catNewsList"></div></div>
-    <aside class="reddit-panel" aria-label="Reddit Buzz">
-      <div class="buzz-head"><span class="buzz-ico">r/</span><b>Reddit Buzz</b><small id="redditStamp">baru saja</small></div>
-      <div id="redditBuzzList"><div class="buzz-empty">Memuat postingan Reddit…</div></div>
-      <a class="buzz-more" href="https://www.reddit.com/r/CryptoCurrency/top/" target="_blank" rel="noopener">Lihat Reddit →</a>
-    </aside>
     </div>
   </section>
   <div class="notice">Berita diperbarui harian oleh agen CryptoScope; harga BTC/ETH/SOL live dari CoinGecko (jam update tertera di panel market). Berita portal bisa dikelola lewat halaman Admin (database Firestore). Selalu periksa sumber informasi; konten bukan saran investasi.</div>
@@ -1260,7 +1239,7 @@ initLightbox();
   applyTheme(document.documentElement.dataset.theme==="light"?"light":"dark");
 })();
 
-/* --- DailyCoinDrip 26 Nov 2026: jam UTC, Sync Feeds, strip Top Performers, Reddit Buzz. --- */
+/* --- DailyCoinDrip 26 Nov 2026: jam UTC, Sync Feeds, strip Top Performers. --- */
 (function(){
   var clk=document.getElementById("utcClock");
   function tickClock(){ if(!clk) return; var d=new Date(); function p(x){return (x<10?"0":"")+x;} clk.textContent=p(d.getUTCHours())+":"+p(d.getUTCMinutes())+":"+p(d.getUTCSeconds())+" UTC"; }
@@ -1321,31 +1300,6 @@ initLightbox();
     finally{ clearTimeout(to); }
   }
   setTimeout(loadPerformers,3000);
-  async function loadRedditBuzz(){
-    var list=document.getElementById("redditBuzzList"); if(!list) return;
-    var stamp=document.getElementById("redditStamp");
-    try{
-      var r=await fetch("reddit-buzz.json"); if(!r.ok) throw new Error("HTTP "+r.status);
-      var d=await r.json();
-      if(stamp&&d.updated) stamp.textContent=d.updated;
-      if(!d.posts||!d.posts.length) throw new Error("empty");
-      list.innerHTML="";
-      d.posts.slice(0,5).forEach(function(p,i){
-        var it=document.createElement("div"); it.className="buzz-item";
-        var rk=document.createElement("span"); rk.className="buzz-rank"; rk.textContent=(i+1); it.appendChild(rk);
-        var bd=document.createElement("div"); bd.className="buzz-body";
-        var a=document.createElement("a"); a.href=p.url||"#"; a.target="_blank"; a.rel="noopener"; a.className="buzz-title"; a.textContent=p.title; bd.appendChild(a);
-        var meta=document.createElement("div"); meta.className="buzz-meta";
-        var chip=document.createElement("span"); chip.className="buzz-sub"; chip.textContent="r/"+p.subreddit; meta.appendChild(chip);
-        meta.appendChild(document.createTextNode(" "+(p.age||"")+(p.author?" \u00b7 u/"+p.author:"")));
-        bd.appendChild(meta);
-        it.appendChild(bd); list.appendChild(it);
-      });
-    }catch(e){
-      list.innerHTML='<div class="buzz-empty">Reddit belum bisa dijangkau dari server CryptoScope, jadi panel ini masih kosong. Begitu akses Reddit pulih, postingan teratas muncul otomatis di sini.<br><a href="https://www.reddit.com/r/CryptoCurrency/top/" target="_blank" rel="noopener">Buka Reddit \u2192</a></div>';
-    }
-  }
-  loadRedditBuzz();
 })();
 </script>
 <script type="module">
