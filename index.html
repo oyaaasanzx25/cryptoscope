@@ -739,20 +739,20 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
     <div class="edu-grid">
             <a class="edu-card rv" href="cryptoscope-1.html#analisis">
         <span class="num">ANALISIS 01</span>
-        <h3>Bitcoin kehilangan level US$60.000 saat Nasdaq reli, Senin jadi ujian berikutnya</h3>
-        <p>Bitcoin turun ke US$58.700 di Coinbase pada sesi Jumat yang dipersingkat dan menutup jendela itu di dekat US$59.850, sementara Nasdaq Composite naik 2,3% ke 24.129,50 dari penutupan Rabu. Volume perdagangan BTC di Coinbase mencapai sekitar 8.437 BTC, sekitar 28% lebih banyak dari jam yang sama pada Rabu. ETF spot Bitcoin AS mencatat arus keluar bersih US$389 juta pada Jumat, dengan IBIT BlackRock menyumbang US$327 juta.</p>
+        <h3>ETF Ethereum staking bisa beri penghasilan ekstra, tapi keluarnya bisa kena biaya tersembunyi</h3>
+        <p>Grayscale menjelaskan dalam pengajuan ke SEC bagaimana penebusan tunai ETF Ethereum staking bekerja saat cadangan ETH yang tidak di-staking habis: penyedia likuiditas memasok dolar tunai sekarang dan menerima ETH belakangan, setelah ETH keluar dari antrean unstaking validator. Pialang yang menebus membayar biaya tetap untuk jeda itu, dan biaya tersebut bisa masuk ke harga yang diterima pemegang saham lewat penawaran yang lebih rendah.</p>
         <span class="go">Baca analisis →</span>
       </a>
             <a class="edu-card rv" href="cryptoscope-1.html#analisis">
         <span class="num">ANALISIS 02</span>
-        <h3>Pemulihan Bitcoin Butuh Pasokan USDT Tumbuh Lagi</h3>
-        <p>Pasokan gabungan USDT di Ethereum dan Tron turun US$8,1 miliar (4,4%) dalam 60 hari hingga 23 November — kontraksi terbesar sejak Agustus 2022 — menjadi US$174,5 miliar, US$12,9 miliar di bawah rekor Mei. Pasokan USDT di Ethereum turun US$22,4 miliar dari rekor November 2025 menjadi US$80,3 miliar, dan sejak 2022 tak satu pun dari 39 penutupan rekor Bitcoin terjadi saat pasokan USDT menyusut.</p>
+        <h3>11,1 juta BTC kini merugi, rekor melampaui bear market 2022</h3>
+        <p>Kontributor CryptoQuant Darkfost menyebut 11,1 juta BTC kini dipegang dalam posisi rugi — rekor tertinggi yang melampaui level bear market 2022. Sekitar 55% pasokan terukur berada di bawah harga perolehan, sementara hanya 9 juta BTC masih untung, dengan rasio untung-rugi sekitar 0,8. Coinglass mencatat puncak 11,42 juta BTC merugi pada 20 November, lalu 11,10 juta pada 27 November; pada 21 November 2022 angkanya 10,60 juta.</p>
         <span class="go">Baca analisis →</span>
       </a>
             <a class="edu-card rv" href="cryptoscope-1.html#analisis">
         <span class="num">ANALISIS 03</span>
-        <h3>Terobosan Matematika AI Bangkitkan Lagi Ketakutan Keamanan Bitcoin</h3>
-        <p>Bukti yang diusulkan untuk Hipotesis Riemann — dikerjakan matematikawan Anthropic dengan bantuan Claude — bangkitkan lagi kekhawatiran soal keamanan kriptografi Bitcoin, tapi analis K33 menilai bukti itu tidak memberi cara menyerang kriptografi; P versus NP tetap belum terpecahkan.</p>
+        <h3>Bitcoin uji level terendah Juni, Indeks Fear &amp; Greed anjlok ke 9</h3>
+        <p>Bitcoin menguji level terendah Juni: penutupan harian 30 Juni sekitar US$58.559 adalah penutupan terlemah tahun ini, dan harga intraday sempat menyentuh US$55.000-US$57.242 sebelum pembeli masuk. Indeks Crypto Fear &amp; Greed jatuh ke 9 — sudah lebih dari 16 hari berturut-turut di zona extreme fear, dari 30-50 sebulan lalu dan 62 tiga bulan lalu.</p>
         <span class="go">Baca analisis →</span>
       </a>
     </div>
@@ -857,13 +857,13 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
   window.addEventListener('resize',function(){size();});
   document.addEventListener('visibilitychange',function(){if(document.hidden){cancelAnimationFrame(raf);}else{raf=requestAnimationFrame(step);}});
 })();
-/* Harga live CoinGecko (fallback = angka terverifikasi 29 Nov 2026 · 14:59 WIB).
+/* Harga live CoinGecko (fallback = angka terverifikasi 29 Nov 2026 · 17:54 WIB).
    Pola portal: timeout AbortController, fetch /global dijeda 1,5 detik (tidak
    bersamaan, hindari 429), retry 1x untuk /global. Kalau fetch gagal, label
    berubah jadi "offline" — harga fallback tetap tampil sebagai data terakhir
    yang terverifikasi, tidak pernah diklaim live. */
 (function(){
-  var FALLBACK_STAMP="29 Nov 2026 · 14:59 WIB";
+  var FALLBACK_STAMP="29 Nov 2026 · 17:54 WIB";
   function fmt(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d===0?0:2,maximumFractionDigits:d===0?0:2});}
   function set(id,txt){var el=document.getElementById(id);if(el)el.textContent=txt;}
   function chg(id,v){var el=document.getElementById(id);if(!el)return;
