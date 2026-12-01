@@ -395,9 +395,9 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
     </div>
     <div class="coin-wrap" aria-hidden="true">
       <div class="coin">₿</div>
-      <div class="chip-float cf1">BTC <span class="up" id="chipBtc">$60.467 · +0,34%</span><small>Bitcoin · live</small></div>
-      <div class="chip-float cf2">ETH <span class="up" id="chipEth">$1.698,80 · +1,25%</span><small>Ethereum · live</small></div>
-      <div class="chip-float cf3">SOL <span class="up" id="chipSol">$73,64 · +2,42%</span><small>Solana · live</small></div>
+      <div class="chip-float cf1">BTC <span class="up" id="chipBtc">$60.581 · +1,60%</span><small>Bitcoin · live</small></div>
+      <div class="chip-float cf2">ETH <span class="up" id="chipEth">$1.699,14 · +2,13%</span><small>Ethereum · live</small></div>
+      <div class="chip-float cf3">SOL <span class="up" id="chipSol">$73,13 · +2,04%</span><small>Solana · live</small></div>
       <svg class="chart" viewBox="0 0 400 90" fill="none" aria-hidden="true">
         <path d="M0 78 L40 66 L80 70 L120 48 L160 56 L200 34 L240 44 L280 22 L320 30 L360 12 L400 18" stroke="#17694f" stroke-width="2.5" stroke-linecap="round"/>
         <path d="M0 78 L40 66 L80 70 L120 48 L160 56 L200 34 L240 44 L280 22 L320 30 L360 12 L400 18 L400 90 L0 90 Z" fill="url(#cg)" opacity=".25"/>
@@ -503,20 +503,20 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
     <div class="mkt-grid">
       <div class="mkt-card rv">
         <div class="mkt-top"><span class="mkt-ic ic-btc">₿</span><span><b>Bitcoin</b><small>BTC / USD</small></span></div>
-        <div class="mkt-price" id="priceBtc">$60.467</div>
-        <div class="mkt-chg up" id="chgBtc">▲ +0,34% (24j)</div>
+        <div class="mkt-price" id="priceBtc">$60.581</div>
+        <div class="mkt-chg up" id="chgBtc">▲ +1,60% (24j)</div>
         <div class="mkt-bars" aria-hidden="true"><i style="height:38%"></i><i style="height:55%"></i><i style="height:44%"></i><i style="height:68%"></i><i style="height:58%"></i><i style="height:82%"></i><i style="height:74%"></i><i style="height:100%"></i></div>
       </div>
       <div class="mkt-card rv">
         <div class="mkt-top"><span class="mkt-ic ic-eth">Ξ</span><span><b>Ethereum</b><small>ETH / USD</small></span></div>
-        <div class="mkt-price" id="priceEth">$1.698,80</div>
-        <div class="mkt-chg up" id="chgEth">▲ +1,25% (24j)</div>
+        <div class="mkt-price" id="priceEth">$1.699,14</div>
+        <div class="mkt-chg up" id="chgEth">▲ +2,13% (24j)</div>
         <div class="mkt-bars" aria-hidden="true"><i style="height:70%"></i><i style="height:52%"></i><i style="height:64%"></i><i style="height:46%"></i><i style="height:58%"></i><i style="height:40%"></i><i style="height:50%"></i><i style="height:36%"></i></div>
       </div>
       <div class="mkt-card rv">
         <div class="mkt-top"><span class="mkt-ic ic-sol">◎</span><span><b>Solana</b><small>SOL / USD</small></span></div>
-        <div class="mkt-price" id="priceSol">$73,64</div>
-        <div class="mkt-chg up" id="chgSol">▲ +2,42% (24j)</div>
+        <div class="mkt-price" id="priceSol">$73,13</div>
+        <div class="mkt-chg up" id="chgSol">▲ +2,04% (24j)</div>
         <div class="mkt-bars" aria-hidden="true"><i style="height:34%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:60%"></i><i style="height:55%"></i><i style="height:76%"></i><i style="height:88%"></i><i style="height:100%"></i></div>
       </div>
     </div>
@@ -840,7 +840,7 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
    berubah jadi "offline" — harga fallback tetap tampil sebagai data terakhir
    yang terverifikasi, tidak pernah diklaim live. */
 (function(){
-  var FALLBACK_STAMP="30 Nov 2026 · 04:27 WIB";
+  var FALLBACK_STAMP="1 Des 2026 · 14:52 WIB";
   function fmt(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d===0?0:2,maximumFractionDigits:d===0?0:2});}
   function set(id,txt){var el=document.getElementById(id);if(el)el.textContent=txt;}
   function chg(id,v){var el=document.getElementById(id);if(!el)return;
