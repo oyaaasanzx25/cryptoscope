@@ -526,7 +526,7 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
       <div class="stat rv"><span>Volume perdagangan 24j</span><b id="statVol">$55 Miliar</b></div>
       <div class="stat rv"><span>Aset kripto aktif</span><b id="statCoins">21.218</b></div>
     </div>
-    <p class="mkt-note">Sumber harga: CoinGecko API (tanpa kunci). Jika API tidak merespons, halaman menampilkan harga terakhir yang terverifikasi pada 2 Des 2026 · 03:17 WIB.</p>
+    <p class="mkt-note">Sumber harga: CoinGecko API (tanpa kunci). Jika API tidak merespons, halaman menampilkan harga terakhir yang terverifikasi pada 2 Des 2026 · 07:02 WIB.</p>
   </div>
 </section>
 
@@ -697,13 +697,13 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
   window.addEventListener('resize',function(){size();});
   document.addEventListener('visibilitychange',function(){if(document.hidden){cancelAnimationFrame(raf);}else{raf=requestAnimationFrame(step);}});
 })();
-/* Harga live CoinGecko (fallback = angka terverifikasi 29 Nov 2026 · 18:48 WIB).
+/* Harga live CoinGecko (fallback = angka terverifikasi 2 Des 2026 · 07:02 WIB).
    Pola portal: timeout AbortController, fetch /global dijeda 1,5 detik (tidak
    bersamaan, hindari 429), retry 1x untuk /global. Kalau fetch gagal, label
    berubah jadi "offline" — harga fallback tetap tampil sebagai data terakhir
    yang terverifikasi, tidak pernah diklaim live. */
 (function(){
-  var FALLBACK_STAMP="1 Des 2026 · 17:31 WIB";
+  var FALLBACK_STAMP="2 Des 2026 · 07:02 WIB";
   function fmt(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d===0?0:2,maximumFractionDigits:d===0?0:2});}
   function set(id,txt){var el=document.getElementById(id);if(el)el.textContent=txt;}
   function chg(id,v){var el=document.getElementById(id);if(!el)return;
