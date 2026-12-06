@@ -114,6 +114,10 @@ h1,h2,h3,.panel-head b,.news-item b,.analysis-body h4,.quick-card b{font-family:
 .section-head a{font-size:12px}
 #breaking .section-head h3::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff6878;margin-right:9px;vertical-align:2px}
 .columns{gap:22px}
+@media(max-width:1100px){.columns{grid-template-columns:1fr}}
+/* Fix 6 Des 2026: ringkasan Trending/Grid max 3 baris, Breaking max 4 baris; .columns 1 kolom di bawah 1100px. */
+#trending .news-item small,#catNewsList .news-item small{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#breakingList .news-item small{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .news-item{padding:18px;gap:16px;align-items:flex-start}
 .news-thumb{width:110px;aspect-ratio:16/9;height:auto;border-radius:8px}
 .news-item b{font-size:15px;line-height:1.35}
@@ -206,6 +210,7 @@ h1,h2,h3,.panel-head b,.news-item b,.analysis-body h4,.quick-card b{font-family:
 .perf-idx-row{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:transparent;display:flex;flex-direction:column;gap:1px}
 .perf-idx-label{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.4px}
 .perf-idx-val{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.perf-idx-val small{margin-left:6px}
 .perf-idx-chg{font-size:11px;font-weight:700}
 @media(max-width:1200px){.perf-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.perf-idx{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}}
 @media(max-width:650px){.perf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.perf-head b{font-size:14px}.perf-price{font-size:16px}}
