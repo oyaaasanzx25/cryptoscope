@@ -573,7 +573,7 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
       <a class="more" href="cryptoscope-1.html#portal">Semua berita →</a>
     </div>
     <div class="news-grid"><a class="news-card rv" href="cryptoscope-1.html#portal">
-        <div class="news-thumb"><img class="proc" src="" alt="Opsi Bitcoin petakan rentang US$12.000 untuk expiry Jumat usai The Fed dan CPI" loading="lazy"><span class="badge cat orange">Bitcoin</span></div>
+        <div class="news-thumb"><img class="proc" src="images/2026-12-06/proc-bitcoin-options-fed-expiry.png" alt="Opsi Bitcoin petakan rentang US$12.000 untuk expiry Jumat usai The Fed dan CPI" loading="lazy"><span class="badge cat orange">Bitcoin</span></div>
         <div class="news-body"><h3>Opsi Bitcoin petakan rentang US$12.000 untuk expiry Jumat usai The Fed dan CPI</h3>
         <p>Bitcoin rebound ke sekitar US$44.520 pada Minggu setelah sempat turun ke US$40.903 pada Sabtu, 5 Desember. Model opsi berbasis harga Derive mematok rentang settlement kontrak Jumat di US$40.729–US$52.837 — selisih…</p>
         <div class="news-src"><b>CryptoSlate</b> · 6 Des 2026 · 22:10 WIB · <span style="color:var(--copper)">Baca di portal →</span></div></div>
@@ -689,13 +689,13 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
   window.addEventListener('resize',function(){size();});
   document.addEventListener('visibilitychange',function(){if(document.hidden){cancelAnimationFrame(raf);}else{raf=requestAnimationFrame(step);}});
 })();
-/* Harga live CoinGecko (fallback = angka terverifikasi 6 Des 2026 · 17:21 WIB).
+/* Harga live CoinGecko (fallback = angka terverifikasi 6 Des 2026 · 18:10 WIB).
    Pola portal: timeout AbortController, semua fetch jalan paralel saat
    halaman dibuka, retry 1x untuk /global. Kalau fetch gagal, label
    berubah jadi "offline" — harga fallback tetap tampil sebagai data terakhir
    yang terverifikasi, tidak pernah diklaim live. */
 (function(){
-  var FALLBACK_STAMP="6 Des 2026 · 17:21 WIB";
+  var FALLBACK_STAMP="6 Des 2026 · 18:10 WIB";
   function fmt(n,d){return n.toLocaleString('id-ID',{minimumFractionDigits:d===0?0:2,maximumFractionDigits:d===0?0:2});}
   function set(id,txt){var el=document.getElementById(id);if(el)el.textContent=txt;}
   function chg(id,v){var el=document.getElementById(id);if(!el)return;
