@@ -341,10 +341,95 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
 .tbl-ic.coin-fb{width:26px;height:26px;font-size:13px}
 @media(max-width:960px){.top-panels{grid-template-columns:1fr}.cat-cards{grid-template-columns:1fr 1fr}.cvc-panels,.cvc-cats,.cvc-market{padding-top:40px}}
 @media(max-width:600px){.cat-cards{grid-template-columns:1fr 1fr}.strip-in{gap:4px 14px;padding:8px 16px}.tbl-rows{margin-left:0}}
+/* --- Reskin Starter 6 Des 2026 — identitas navy #101827 + merah #e53935 + gold #e8ad20 ala starter template. Hanya tampilan: semua id/class/JS, slot berita & perbaikan bug tidak disentuh. --- */
+:root:not([data-theme="dark"]){--bg:#f4f6f8;--bg2:#ffffff;--panel:#ffffff;--panel2:#eef2f6;--line:#e5e9ef;--line2:#d1d5db;--gold:#e53935;--gold-light:#e53935;--amber:#e53935;--copper:#e53935;--blue:#e53935;--cyan:#e53935;--ink:#111827;--mut:#667085;--mut2:#98a2b3}
+[data-theme="dark"]{--bg:#0b111b;--bg2:#111b2a;--panel:#111b2a;--panel2:#0d1526;--line:#263448;--line2:#34445e;--gold:#e53935;--gold-light:#f4b942;--amber:#e8ad20;--copper:#f4b942;--blue:#e53935;--cyan:#f4b942;--ink:#edf2f7;--mut:#a2adbd;--mut2:#7d8aa0}
+/* topline + mast navy ala starter */
+.topline{background:#0b1220;color:#cbd5e1;font-size:12px}
+.topline-in{display:flex;justify-content:space-between;gap:14px;padding-top:7px;padding-bottom:7px}
+.topline-in span:last-child{color:#9eabbc}
+header{background:#101827;border-bottom:1px solid #101827}
+.hd-in{height:64px}
+.logo b{color:#fff}
+.logo small{color:#9eabbc}
+.mark{background:linear-gradient(135deg,#f4b942,#e8ad20);color:#101827;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 4px 16px rgba(232,173,32,.35)}
+.logo b .scope{color:#f4b942;-webkit-text-fill-color:#f4b942}
+nav.main a{color:#d7dfeb}
+nav.main a:hover{color:#f4b942;background:rgba(255,255,255,.08)}
+.theme-toggle{background:transparent;border-color:#344257;color:#fff}
+.theme-toggle:hover{border-color:#f4b942}
+.hd-cta .btn{border-color:#344257;color:#fff}
+.hd-cta .btn:hover{border-color:#f4b942;background:rgba(255,255,255,.08)}
+.burger{border-color:#344257;color:#fff}
+[data-theme="dark"] header{background:#080e17;border-bottom-color:#080e17}
+[data-theme="dark"] .mark{background:linear-gradient(135deg,#f4b942,#e8ad20);color:#101827}
+[data-theme="dark"] .logo b .scope{background:none;-webkit-background-clip:initial;background-clip:initial;color:#f4b942;-webkit-text-fill-color:#f4b942}
+@media(max-width:960px){nav.main{background:#101827;border-bottom:1px solid #263448;top:64px}nav.main a{color:#d7dfeb}}
+@media(max-width:960px){[data-theme="dark"] nav.main{background:#080e17;border-bottom-color:#263448}}
+@media(max-width:600px){.topline{font-size:10px}.topline-in span:last-child{display:none}}
+/* tombol + aksen merah starter */
+.btn{background:#e53935}
+.btn:hover{background:#c62828}
+.btn.ghost:hover{background:rgba(229,57,53,.06)}
+[data-theme="dark"] .btn{background:#e53935;color:#fff}
+[data-theme="dark"] .btn:hover{background:#c62828}
+[data-theme="dark"] .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
+[data-theme="dark"] .btn.ghost:hover{background:rgba(229,57,53,.06)}
+[data-theme="dark"] .hd-cta .btn{background:transparent;color:#fff;border-color:#344257}
+/* hero */
+.hero{background:var(--bg)}
+.hero-glow{background:radial-gradient(ellipse at center,rgba(229,57,53,.10),transparent 65%)}
+.hero-stats b{color:#e53935}
+[data-theme="dark"] .hero{background:#0b111b}
+[data-theme="dark"] .hero-glow{background:radial-gradient(ellipse at center,rgba(232,173,32,.12),transparent 65%)}
+[data-theme="dark"] .hero-stats b,[data-theme="dark"] .about-stats b{background:none;-webkit-text-fill-color:#f4b942;color:#f4b942}
+[data-theme="dark"] .mkt-price,[data-theme="dark"] .stat b{background:none;-webkit-text-fill-color:var(--ink);color:var(--ink)}
+/* ticker + chip */
+.ticker{background:var(--panel)}
+.ticker-track b{color:var(--ink)}
+.ticker-track .dot{color:#e53935}
+[data-theme="dark"] .ticker{background:#111b2a}
+[data-theme="dark"] .ticker-track b{color:var(--ink)}
+.chip-float{background:var(--panel)}
+.chip-float{z-index:2}
+[data-theme="dark"] .chip-float{background:#111b2a;box-shadow:0 10px 26px rgba(0,0,0,.45)}
+/* Fix 6 Des 2026: kartu samping Breaking jangan melar setinggi kartu utama
+   kalau hanya ada 1 berita samping — tinggi ikut konten saja. */
+.break-side{justify-content:flex-start}
+.break-item{flex:none}
+/* badge + kartu */
+.badge.cat{background:rgba(229,57,53,.08);color:#e53935;border:1px solid rgba(229,57,53,.35)}
+.news-card:hover,.mkt-card:hover,.edu-card:hover,.princ:hover,.cat-card:hover{box-shadow:0 12px 35px rgba(16,24,39,.10)}
+.cat-img{background:linear-gradient(135deg,#223b59,#101827 55%,#354b62)}
+.chart path{stroke:#e53935}
+.mkt-bars i{background:linear-gradient(180deg,#e53935,rgba(229,57,53,.15))}
+[data-theme="dark"] .mkt-bars i{background:linear-gradient(180deg,#e53935,rgba(229,57,53,.15))}
+/* tabel */
+.tbl-tab.active{background:#e53935;border-color:#e53935}
+.tbl-pg button.active{background:#e53935;border-color:#e53935}
+[data-theme="dark"] .tbl-tab.active{background:#e53935;border-color:#e53935}
+[data-theme="dark"] .tbl-pg button.active{background:#e53935;border-color:#e53935}
+.coin-fb{background:#e53935}
+/* CTA band navy + footer navy ala starter */
+.cta-band{background:linear-gradient(135deg,#101827,#17243a)}
+.cta-band .btn{background:#e53935;color:#fff}
+.cta-band .btn:hover{background:#c62828}
+[data-theme="dark"] .cta-band{background:linear-gradient(135deg,#080e17,#121f31)}
+[data-theme="dark"] .cta-band .btn{background:#e53935;color:#fff}
+[data-theme="dark"] .cta-band .btn:hover{background:#c62828}
+footer{background:#0a111d}
+.ft-grid h4{color:#fff}
+.ft-grid a{color:#9eabbc}
+.ft-grid a:hover{color:#fff}
+.ft-grid p{color:#9eabbc}
+.disclaimer{border-top-color:rgba(255,255,255,.12);color:#8290a3}
+.disclaimer b{color:#d5deea}
+[data-theme="dark"] footer{background:#0a111d}
 </style>
 <script>try{var __t=localStorage.getItem("cryptoscope-theme");if(__t==="dark"){document.documentElement.dataset.theme="dark";var __m=document.querySelector('meta[name="theme-color"]');if(__m){__m.setAttribute("content","#040406");}}}catch(e){}</script>
 </head>
 <body>
+<div class="topline"><div class="wrap topline-in"><span>INDEPENDENT DIGITAL ASSET &amp; FINANCIAL NEWS</span><span>The Future of Crypto Starts Here</span></div></div>
 <header>
   <div class="wrap hd-in">
     <a class="logo" href="index.html" aria-label="CryptoScope — Beranda">
