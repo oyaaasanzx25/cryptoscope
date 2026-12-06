@@ -1145,7 +1145,7 @@ async function loadGlobalMarket(){
     if(stamp) stamp.textContent="Live \u00b7 "+stampTime()+" WIB \u00b7 CoinGecko";
   }
   function fail(){
-    if(stamp) stamp.textContent="Data 28 Nov 2026 \u00b7 01:04 WIB \u00b7 offline \u2014 CoinGecko tidak terjangkau";
+    if(stamp) stamp.textContent="offline \u00b7 "+stampTime()+" WIB \u00b7 CoinGecko tidak terjangkau";
     if(elCap && elCap.textContent.trim()==="\u2014") elCap.innerHTML="\u2014<small>Gagal memuat \u00b7 coba muat ulang halaman</small>";
     if(elDom && elDom.textContent.trim()==="\u2014") elDom.innerHTML="\u2014<small>Gagal memuat \u00b7 coba muat ulang halaman</small>";
   }
