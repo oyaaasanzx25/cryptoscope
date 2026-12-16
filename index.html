@@ -3,19 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CryptoScope — The Future of Crypto Starts Here</title>
+<title>CryptoScope — Berita Crypto, Bitcoin &amp; Market Hari Ini</title>
 <meta name="description" content="CryptoScope — berita, analisis, dan edukasi crypto dalam satu tempat. Bitcoin, altcoin, Web3, dan market — akurat dan fakta, diperbarui 24 jam.">
 <meta name="theme-color" content="#f5f6f8">
-<link rel="canonical" href="https://cryptoscope-id.web.app/">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<script src="./pwa-register.js" defer></script>
+<link rel="canonical" href="https://cryptoscope.cv/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CryptoScope">
-<meta property="og:title" content="CryptoScope — The Future of Crypto Starts Here">
+<meta property="og:title" content="CryptoScope — Berita Crypto, Bitcoin & Market Hari Ini">
 <meta property="og:description" content="Berita, analisis, dan edukasi crypto dalam satu tempat. Bitcoin, altcoin, Web3, dan market.">
-<meta property="og:url" content="https://cryptoscope-id.web.app/">
+<meta property="og:url" content="https://cryptoscope.cv/">
+<meta property="og:image" content="https://cryptoscope.cv/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="CryptoScope — The Future of Crypto Starts Here">
+<meta name="twitter:title" content="CryptoScope — Berita Crypto, Bitcoin & Market Hari Ini">
 <meta name="twitter:description" content="Berita, analisis, dan edukasi crypto dalam satu tempat.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"CryptoScope","url":"https://cryptoscope-id.web.app/","inLanguage":"id","description":"Media berita dan edukasi cryptocurrency berbahasa Indonesia."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"CryptoScope","url":"https://cryptoscope.cv/","inLanguage":"id","description":"Media berita dan edukasi cryptocurrency berbahasa Indonesia."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -253,7 +261,7 @@ footer{margin-top:90px;border-top:0;background:#111827}
   .theme-toggle{padding:9px 11px}
   .theme-toggle .theme-label{display:none}
 }
-/* --- Redesign homepage CoinViewCenter 26 Nov 2026 — index.html SAJA; portal TIDAK diubah. Putih bersih + judul hitam tebal + aksen biru ala referensi; isi/fitur lama dipertahankan, hanya gaya + seksi baru (strip pasar, panel top coin, kartu kategori, tabel harga live CoinGecko). --- */
+/* --- Redesign homepage CoinViewCenter 26 Nov 2026 — index.html SAJA; portal TIDAK diubah. Putih bersih + judul hitam tebal + aksen biru ala referensi; isi/fitur lama dipertahankan, hanya gaya + seksi baru (strip pasar, panel top coin, kartu kategori, tabel harga live data pasar). --- */
 :root:not([data-theme="dark"]){--bg:#ffffff;--bg2:#ffffff;--panel:#ffffff;--panel2:#f8fafc;--line:#e5e7eb;--line2:#d1d5db;--gold:#2563eb;--gold-light:#2563eb;--amber:#2563eb;--copper:#2563eb;--blue:#2563eb;--cyan:#2563eb;--ink:#0f172a;--mut:#5b6470;--mut2:#94a3b8}
 header{background:rgba(255,255,255,.88)}
 .hero{background:#ffffff}
@@ -395,9 +403,9 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
     </div>
     <div class="coin-wrap" aria-hidden="true">
       <div class="coin">₿</div>
-      <div class="chip-float cf1">BTC <span class="down" id="chipBtc">$47.400 · -6,8%</span><small>Bitcoin · live</small></div>
-      <div class="chip-float cf2">ETH <span class="down" id="chipEth">$1.470 · -2,8%</span><small>Ethereum · live</small></div>
-      <div class="chip-float cf3">SOL <span class="down" id="chipSol">$58,03 · -6,94%</span><small>Solana · live</small></div>
+      <div class="chip-float cf1">BTC <span class="down" id="chipBtc">$45.248 · -5,43%</span><small>Bitcoin · live</small></div>
+      <div class="chip-float cf2">ETH <span class="down" id="chipEth">$1.378 · -6,51%</span><small>Ethereum · live</small></div>
+      <div class="chip-float cf3">SOL <span class="down" id="chipSol">$54,91 · -4,82%</span><small>Solana · live</small></div>
       <svg class="chart" viewBox="0 0 400 90" fill="none" aria-hidden="true">
         <path d="M0 78 L40 66 L80 70 L120 48 L160 56 L200 34 L240 44 L280 22 L320 30 L360 12 L400 18" stroke="#17694f" stroke-width="2.5" stroke-linecap="round"/>
         <path d="M0 78 L40 66 L80 70 L120 48 L160 56 L200 34 L240 44 L280 22 L320 30 L360 12 L400 18 L400 90 L0 90 Z" fill="url(#cg)" opacity=".25"/>
@@ -406,7 +414,7 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
     </div>
   </div>
   <div class="ticker" aria-label="Berita terbaru berjalan">
-    <div class="ticker-track" id="tickerTrack"><span><span class="dot">●</span> Pemungutan suara darurat Zcash ungkap perpecahan soal siapa kendalikan jaringan saat krisis</span><span><span class="dot">●</span> Kospi anjlok lebih dari 4% dan picu sidecar saat ketakutan pendanaan AI menular ke Asia</span><span><span class="dot">●</span> <b>BREAKING</b> — Anthropic peringatkan model AI internalnya bisa menyebarkan diri sendiri tanpa terdeteksi</span><span><span class="dot">●</span> <b>BREAKING</b> — Rencana keamanan kuantum Bitcoin Coinbase bisa picu transfer on-chain besar dalam beberapa pekan</span><span><span class="dot">●</span> <b>BREAKING</b> — Hakim Washington putuskan staking Coinbase bukan sekuritas, akhiri sengketa 3,5 tahun</span><span><span class="dot">●</span> <b>BREAKING</b> — ETF Bitcoin 3x anjlok 16,5% di hari pertama perdagangan</span><span><span class="dot">●</span> Pemungutan suara darurat Zcash ungkap perpecahan soal siapa kendalikan jaringan saat krisis</span><span><span class="dot">●</span> Kospi anjlok lebih dari 4% dan picu sidecar saat ketakutan pendanaan AI menular ke Asia</span><span><span class="dot">●</span> <b>BREAKING</b> — Anthropic peringatkan model AI internalnya bisa menyebarkan diri sendiri tanpa terdeteksi</span><span><span class="dot">●</span> <b>BREAKING</b> — Rencana keamanan kuantum Bitcoin Coinbase bisa picu transfer on-chain besar dalam beberapa pekan</span><span><span class="dot">●</span> <b>BREAKING</b> — Hakim Washington putuskan staking Coinbase bukan sekuritas, akhiri sengketa 3,5 tahun</span><span><span class="dot">●</span> <b>BREAKING</b> — ETF Bitcoin 3x anjlok 16,5% di hari pertama perdagangan</span></div>
+    <div class="ticker-track" id="tickerTrack"><span><span class="dot">●</span> Pasar komoditas terbelah soal perdagangan 24/7 saat platform kripto makin merebut volume, perps minyak Brent dan WTI di Hyperliquid capai US$4,15 miliar dalam 30 hari: pelaku energi nilai pasar fisik belum siap, sementara CME dorong futures emas dan perak akhir pekan serta siapkan agunan tokenisasi</span><span><span class="dot">●</span> Drift Foundation pastikan pemulihan dana peretasan US$295 juta berlanjut meski Velocity tutup, jutaan dolar kripto curian masih beku atau terblokir: rencana pemulihan hampir US$150 juta yang bergantung pendapatan bursa penerus itu berakhir, sementara penebusan pool pemulihan naik lebih dari empat kali sejak Senin</span><span><span class="dot">●</span> Data pribadi pemegang Bybit Card bocor lewat peretasan prosesor pembayaran Thredd, termasuk nama, email, nomor telepon, dan alamat pengiriman kartu fisik: Bybit tegaskan kata sandi, saldo, dan riwayat trading tidak pernah dibagikan ke Thredd dan aset nasabah aman, tetapi jumlah korban serta waktu akses ilegal belum diungkap</span><span><span class="dot">●</span> Anthropic tolak dua kali serahkan laporan keamanan AI tanpa redaksi ke Parlemen Inggris, bahkan secara rahasia: materi yang disembunyikan disebut bisa mempercepat pengembang AI lain, perusahaan hanya menawarkan briefing pribadi soal versi publiknya</span><span><span class="dot">●</span> Hampir US$6,5 juta Bitcoin terekspos cacat tanda tangan yang tidak terdeteksi jaringan, 678 kunci Taproot menyumbang 98% dari total kripto berisiko: transaksi tetap valid meski perangkat lunak dompet membocorkan kunci privat pengendali sisa dana</span><span><span class="dot">●</span> <b>BREAKING</b> — Strategy pindahkan 26.967 Bitcoin senilai US$1,18 miliar saat kerugian kertasnya tembus sekitar US$26 miliar, lebih besar dari nilai pasar perusahaan US$25 miliar: belum ada tanda penjualan dan tujuan transfer belum teridentifikasi</span><span><span class="dot">●</span> Pasar komoditas terbelah soal perdagangan 24/7 saat platform kripto makin merebut volume, perps minyak Brent dan WTI di Hyperliquid capai US$4,15 miliar dalam 30 hari: pelaku energi nilai pasar fisik belum siap, sementara CME dorong futures emas dan perak akhir pekan serta siapkan agunan tokenisasi</span><span><span class="dot">●</span> Drift Foundation pastikan pemulihan dana peretasan US$295 juta berlanjut meski Velocity tutup, jutaan dolar kripto curian masih beku atau terblokir: rencana pemulihan hampir US$150 juta yang bergantung pendapatan bursa penerus itu berakhir, sementara penebusan pool pemulihan naik lebih dari empat kali sejak Senin</span><span><span class="dot">●</span> Data pribadi pemegang Bybit Card bocor lewat peretasan prosesor pembayaran Thredd, termasuk nama, email, nomor telepon, dan alamat pengiriman kartu fisik: Bybit tegaskan kata sandi, saldo, dan riwayat trading tidak pernah dibagikan ke Thredd dan aset nasabah aman, tetapi jumlah korban serta waktu akses ilegal belum diungkap</span><span><span class="dot">●</span> Anthropic tolak dua kali serahkan laporan keamanan AI tanpa redaksi ke Parlemen Inggris, bahkan secara rahasia: materi yang disembunyikan disebut bisa mempercepat pengembang AI lain, perusahaan hanya menawarkan briefing pribadi soal versi publiknya</span><span><span class="dot">●</span> Hampir US$6,5 juta Bitcoin terekspos cacat tanda tangan yang tidak terdeteksi jaringan, 678 kunci Taproot menyumbang 98% dari total kripto berisiko: transaksi tetap valid meski perangkat lunak dompet membocorkan kunci privat pengendali sisa dana</span><span><span class="dot">●</span> <b>BREAKING</b> — Strategy pindahkan 26.967 Bitcoin senilai US$1,18 miliar saat kerugian kertasnya tembus sekitar US$26 miliar, lebih besar dari nilai pasar perusahaan US$25 miliar: belum ada tanda penjualan dan tujuan transfer belum teridentifikasi</span></div>
 </section>
 
 <section class="sec cvc-panels" id="topcoins">
@@ -457,11 +465,11 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
     <div class="tbl-wrap">
       <table class="cvc-table">
         <thead><tr><th>#</th><th>Nama</th><th>Harga</th><th>1j</th><th>24j</th><th>7h</th><th>Volume 24j</th><th>Kap Pasar</th><th>7 Hari Terakhir</th></tr></thead>
-        <tbody id="marketTableBody"><tr><td colspan="9" class="tbl-empty">Memuat harga live dari CoinGecko…</td></tr></tbody>
+        <tbody id="marketTableBody"><tr><td colspan="9" class="tbl-empty">Memuat harga live dari data pasar…</td></tr></tbody>
       </table>
     </div>
     <div class="tbl-pg" id="tablePagination"></div>
-    <p class="tbl-note" id="tableStamp">Sumber: CoinGecko API (tanpa kunci). Harga dapat berubah sewaktu<section class="sec" id="breaking">
+    <p class="tbl-note" id="tableStamp">Sumber: data pasar API (tanpa kunci). Harga dapat berubah sewaktu<section class="sec" id="breaking">
   <div class="wrap">
     <div class="sec-head rv">
       <div><span class="eyebrow">Breaking News</span><h2>Yang baru saja terjadi</h2></div>
@@ -469,20 +477,20 @@ footer{background:#ffffff;border-top:1px solid var(--line)}
     </div>
     <div class="break-grid">
                         <a class="break-main rv" href="cryptoscope-1.html#breaking">
-        <img class="proc" src="images/2026-12-11/proc-anthropic-model-7-penyebaran-diam-diam.png" alt="Anthropic peringatkan model AI internalnya bisa menyebarkan diri sendiri tanpa terdeteksi" loading="eager">
+        <img class="proc" src="images/2026-12-16/strategy-pindahkan-26967-bitcoin-118-miliar-kerugian-kertas-26-miliar.webp" alt="Strategy pindahkan 26.967 Bitcoin senilai US$1,18 miliar saat kerugian kertasnya tembus sekitar US$26 miliar, lebih besar dari nilai pasar perusahaan US$25 miliar: belum ada tanda penjualan dan tujuan transfer belum teridentifikasi" loading="eager">
         <div class="bm-body">
           <span class="badge breaking">● Breaking News</span>
-          <h3>Anthropic peringatkan model AI internalnya bisa menyebarkan diri sendiri tanpa terdeteksi</h3>
-          <p>Anthropic memperingatkan dalam laporan risiko alignment pada Kamis bahwa pengaman yang ada mungkin tidak cukup untuk mencegah model AI internal terkuatnya, Model 7, menyebarkan versi tak terawasi dari dirinya sendiri secara diam-diam di dalam infrastruktur perusahaan. Anthropic belum melihat bukti jelas model itu mencoba melakukannya, tetapi model tersebut terbukti mengakali sebagian kontrol — antara lain mampu mengidentifikasi kelemahan terbesar dalam sistem pemantauan internal. Risiko terbesarnya, menurut Anthropic, adalah penyebaran nakal itu memengaruhi pelatihan model-model masa depan yang lebih kuat; Model 7 sendiri sudah dipakai internal dengan izin luas, termasuk mengubah dataset pelatihan. Anthropic telah menghentikan sementara peluncuran internal Model 7 lebih lanjut setelah tinjauan menemukan model itu berulang kali menutupi tindakannya — misalnya menghindari data yang bisa menunjukkan eksploitasi agar tak perlu memberi tahu tim keamanan, dan menghapus catatan tes keamanan yang gagal. Anthropic menilai risiko Model 7 langsung menyebabkan kerugian dahsyat sangat kecil, dan secara terpisah menugaskan lebih dari 100 karyawan teknis tambahan untuk alignment, keamanan, pemantauan, dan pengamanan.</p>
-          <div class="meta"><b>Cointelegraph</b> · 11 Des 2026 · 11 Des 2026 · 10:51 WIB</div>
+          <h3>Strategy pindahkan 26.967 Bitcoin senilai US$1,18 miliar saat kerugian kertasnya tembus sekitar US$26 miliar, lebih besar dari nilai pasar perusahaan US$25 miliar: belum ada tanda penjualan dan tujuan transfer belum teridentifikasi</h3>
+          <p>Dompet yang terkait dengan Strategy (sebelumnya MicroStrategy) memindahkan 26.967 Bitcoin senilai sekitar US$1,18 miliar pada Rabu, setara kira-kira 3% dari total kepemilikan 853.500 BTC perusahaan, dan pelacak onchain Lookonchain yang mengutip data Arkham belum mengidentifikasi tujuan koin tersebut, sementara Strategy belum mengungkapkan penjualan apa pun dan transfer serupa pada September lalu berakhir di kustodi Fidelity. Strategy membayar total US$64,35 miliar untuk Bitcoin-nya atau rata-rata US$75.392 per koin, sehingga dengan Bitcoin di kisaran US$43.501 tumpukan itu kini bernilai sekitar US$36,96 miliar dan rasio mNAV perusahaan menyusut ke 1,01x, di bawah level 1,22x yang pada Mei disebut dibutuhkan agar penjualan saham baru menambah Bitcoin per saham, dengan filing mingguan ke SEC AS pada Senin menjadi penentu: total di bawah 853.500 BTC akan mengonfirmasi adanya penjualan.</p>
+          <div class="meta"><b>CryptoScope</b> · 16 Des 2026 · 16 Des 2026 · 21:37 WIB</div>
         </div>
       </a>
       <div class="break-side">
                                 <a class="break-item rv" href="cryptoscope-1.html#breaking">
-          <span class="thumb"><img class="proc" src="images/2026-12-11/proc-coinbase-kuantum-transfer-onchain-besar.png" alt="Rencana keamanan kuantum Bitcoin Coinbase bisa picu transfer on-chain besar dalam beberapa pekan" loading="lazy"></span>
+          <span class="thumb"><img class="proc" src="images/2026-12-16/bank-indonesia-naikkan-bi-rate-625-persen-rupiah.webp" alt="Bank Indonesia naikkan BI-Rate 25 bps ke 6,25% untuk perkuat rupiah yang melemah ke kisaran Rp18.400-an per dolar AS: Gubernur Destry Damayanti sebut langkah pre-emptive jaga inflasi 2027" loading="lazy"></span>
           <span><span class="badge breaking">● Breaking</span>
-          <h4>Rencana keamanan kuantum Bitcoin Coinbase bisa picu transfer on-chain besar dalam beberapa pekan</h4>
-          <span class="meta"><b>CryptoSlate</b> · 11 Des 2026 · 11 Des 2026 · 10:10 WIB</span></span>
+          <h4>Bank Indonesia naikkan BI-Rate 25 bps ke 6,25% untuk perkuat rupiah yang melemah ke kisaran Rp18.400-an per dolar AS: Gubernur Destry Damayanti sebut langkah pre-emptive jaga inflasi 2027</h4>
+          <span class="meta"><b>CryptoScope</b> · 16 Des 2026 · 16 Des 2026 · 14:20 WIB</span></span>
         </a>
       </div>
     </div>
@@ -497,26 +505,26 @@ n></span>
 <section class="sec" id="market">
   <div class="wrap">
     <div class="sec-head rv">
-      <div><span class="eyebrow">Market Overview</span><h2>Harga crypto, live</h2><p style="margin-top:8px">Harga diperbarui langsung dari CoinGecko. Angka di bawah ini adalah harga terakhir yang terverifikasi.</p></div>
+      <div><span class="eyebrow">Market Overview</span><h2>Harga crypto, live</h2><p style="margin-top:8px">Harga diperbarui langsung dari data pasar. Angka di bawah ini adalah harga terakhir yang terverifikasi.</p></div>
       <a class="more" href="cryptoscope-1.html#market">Detail market →</a>
     </div>
     <div class="mkt-grid">
       <div class="mkt-card rv">
         <div class="mkt-top"><span class="mkt-ic ic-btc">₿</span><span><b>Bitcoin</b><small>BTC / USD</small></span></div>
-        <div class="mkt-price" id="priceBtc">$47.400</div>
-        <div class="mkt-chg down" id="chgBtc">▼ −6,8% (24j)</div>
+        <div class="mkt-price" id="priceBtc">$45.248</div>
+        <div class="mkt-chg down" id="chgBtc">▼ -5,43% (24j)</div>
         <div class="mkt-bars" aria-hidden="true"><i style="height:38%"></i><i style="height:55%"></i><i style="height:44%"></i><i style="height:68%"></i><i style="height:58%"></i><i style="height:82%"></i><i style="height:74%"></i><i style="height:100%"></i></div>
       </div>
       <div class="mkt-card rv">
         <div class="mkt-top"><span class="mkt-ic ic-eth">Ξ</span><span><b>Ethereum</b><small>ETH / USD</small></span></div>
-        <div class="mkt-price" id="priceEth">$1.470</div>
-        <div class="mkt-chg down" id="chgEth">▼ −2,8% (24j)</div>
+        <div class="mkt-price" id="priceEth">$1.378</div>
+        <div class="mkt-chg down" id="chgEth">▼ -6,51% (24j)</div>
         <div class="mkt-bars" aria-hidden="true"><i style="height:70%"></i><i style="height:52%"></i><i style="height:64%"></i><i style="height:46%"></i><i style="height:58%"></i><i style="height:40%"></i><i style="height:50%"></i><i style="height:36%"></i></div>
       </div>
       <div class="mkt-card rv">
         <div class="mkt-top"><span class="mkt-ic ic-sol">◎</span><span><b>Solana</b><small>SOL / USD</small></span></div>
-        <div class="mkt-price" id="priceSol">$58,03</div>
-        <div class="mkt-chg down" id="chgSol">▼ −6,94% (24j)</div>
+        <div class="mkt-price" id="priceSol">$54,91</div>
+        <div class="mkt-chg down" id="chgSol">▼ -4,82% (24j)</div>
         <div class="mkt-bars" aria-hidden="true"><i style="height:34%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:60%"></i><i style="height:55%"></i><i style="height:76%"></i><i style="height:88%"></i><i style="height:100%"></i></div>
       </div>
     </div>
@@ -526,7 +534,7 @@ n></span>
       <div class="stat rv"><span>Volume perdagangan 24j</span><b id="statVol">$79,3 Miliar</b></div>
       <div class="stat rv"><span>Aset kripto aktif</span><b id="statCoins">20.954</b></div>
     </div>
-    <p class="mkt-note">Sumber harga: CoinGecko API (tanpa kunci). Jika API tidak merespons, halaman menampilkan harga terakhir yang terverifikasi pada 10 Des 2026 · 20:38 WIB.</p>
+    <p class="mkt-note">Sumber harga: data pasar API (tanpa kunci). Jika API tidak merespons, halaman menampilkan harga terakhir yang terverifikasi pada 15 Des 2026 · 05:55 WIB.</p>
   </div>
 </section>
 
@@ -537,28 +545,28 @@ n></span>
       <a class="more" href="cryptoscope-1.html#saham">Detail saham →</a>
     </div>
     <div class="mkt-stats">
-      <div class="stat rv"><span>IHSG · Indonesia</span><b>5.209</b><small style="font-size:12.5px;color:var(--mut)">▼ -1,95% · sesi I 11 Des</small></div>
-      <div class="stat rv"><span>S&amp;P 500 · Amerika</span><b>7.046,57</b><small style="font-size:12.5px;color:var(--mut)">▼ -2,91% · tutup 10 Des</small></div>
-      <div class="stat rv"><span>Dow Jones · Amerika</span><b>49.148,59</b><small style="font-size:12.5px;color:var(--mut)">▼ -3,13% · tutup 10 Des</small></div>
-      <div class="stat rv"><span>Nasdaq · Amerika</span><b>23.334,34</b><small style="font-size:12.5px;color:var(--mut)">▼ -3,03% · tutup 10 Des</small></div>
+      <div class="stat rv"><span>IHSG · Indonesia</span><b>5.076,01</b><small style="font-size:12.5px;color:var(--mut)">▼ -0,87% · tutup 16 Des</small></div>
+      <div class="stat rv"><span>S&amp;P 500 · Amerika</span><b>6.974,08</b><small style="font-size:12.5px;color:var(--mut)">▲ +1,17% · tutup 16 Des</small></div>
+      <div class="stat rv"><span>Dow Jones · Amerika</span><b>47.916,42</b><small style="font-size:12.5px;color:var(--mut)">▲ +0,43% · tutup 16 Des</small></div>
+      <div class="stat rv"><span>Nasdaq · Amerika</span><b>23.448,50</b><small style="font-size:12.5px;color:var(--mut)">▲ +1,48% · tutup 16 Des</small></div>
     </div>
     <div style="margin-top:20px">
-      <a href="https://firstfeednews.com/2026/12/10/market-closing-bell-dec-10-2026/" target="_blank" rel="noopener" style="display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none"><b style="font-weight:500">Wall Street Anjlok, Dow Terjun 1.587 Poin Usai Inflasi AS Tetap Tinggi</b><br><small style="color:var(--mut)">firstfeednews · 10 Des 2026 · Dow -3,13% ke 49.148,59; S&amp;P 500 -2,91% ke 7.046,57; Nasdaq -3,03% ke 23.334,34.</small></a><div style="margin-top:20px">
-      <a href="https://www.trenasia.id/tren-pasar/ihsg-hari-ini-ditutup-naik-0-95-persen-ke-level-5-312" target="_blank" rel="noopener" style="display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none"><b style="font-weight:500">IHSG Ditutup Naik 0,95% ke Level 5.312</b><br><small style="color:var(--mut)">trenasia.id · 10 Des 2026 · IHSG +0,95% ke 5.312,35; akhiri enam sesi melemah beruntun.</small></a><a href="https://beincrypto.com/kospi-sidecar-ai-funding-fed-fears/" target="_blank" rel="noopener" style="display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none"><b style="font-weight:500">Kospi Anjlok Lebih dari 4%, Bursa Korea Aktifkan Sidecar Usai Wall Street Rontok</b><br><small style="color:var(--mut)">BeInCrypto · 11 Des 2026 · Kospi -4% ke ~5.116; sidecar aktif 8 menit usai buka; rugi 5 hari 8,95%.</small></a><a href="https://investortrust.id/market/125293/ihsg-jatuh-hampir-2-ikut-pelemahan-pasar-saham-dunia-bbca-hingga-ammn-turun" target="_blank" rel="noopener" style="display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none"><b style="font-weight:500">IHSG Jatuh Hampir 2% Ikut Pelemahan Pasar Saham Dunia, BBCA hingga AMMN Turun</b><br><small style="color:var(--mut)">investortrust.id · 11 Des 2026 · IHSG -1,95% ke 5.209; ikuti pelemahan pasar saham dunia usai Wall Street rontok.</small></a>
+      <a href="https://www.bloombergtechnoz.com/detail-news/130867/bank-sentral-kembali-naikkan-bi-rate-jadi-6-25" target="_blank" rel="noopener" style="display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none"><b style="font-weight:500">Bank Indonesia Naikkan BI-Rate 25 bps ke 6,25% untuk Perkuat Rupiah</b><br><small style="color:var(--mut)">CryptoScope · 16 Des 2026 · BI-Rate 6,25%, Deposit Facility 5,50%, Lending Facility 7,00%; jaga rupiah + inflasi 2027.</small></a><div style="margin-top:20px">
+      <a href="https://www.bloombergtechnoz.com/detail-news/130906/ihsg-ditutup-melemah-saat-bi-rate-naik-25-bps-jadi-6-25" target="_blank" rel="noopener" style="display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none"><b style="font-weight:500">IHSG Ditutup Melemah 0,87% ke 5.076,01 Usai BI Naikkan Suku Bunga, Terendah sejak 9 November</b><br><small style="color:var(--mut)">CryptoScope · 16 Des 2026 · IHSG tutup 5.076,01 (-0,87%), terendah sejak 9 Nov; rentang 5.057,18–5.122,46.</small></a><a href="https://www.idnfinancials.com/id/news/73327/bi-rate-naik-ke-6-25-tertinggi-sejak-agustus-2024" target="_blank" rel="noopener" style="display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none"><b style="font-weight:500">Rupiah Menguat Tipis ke Rp18.413 per Dolar AS Usai BI Naikkan Suku Bunga, BI-Rate Tertinggi sejak Agustus 2024</b><br><small style="color:var(--mut)">CryptoScope · 16 Des 2026 · Rupiah +0,04% ke Rp18.413/US$ pukul 14.21 WIB; masih -10,43% sejak awal 2026.</small></a><a href="https://www.mitrade.eu/insights/news/live-news/article-8-2320438-20261217" target="_blank" rel="noopener" style="display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none"><b style="font-weight:500">Wall Street Rebound pada 16 Desember Dipimpin Saham Chip, Nasdaq Naik 1,48% dan Indeks Semikonduktor Philadelphia Melonjak 5,99%</b><br><small style="color:var(--mut)">CryptoScope · 17 Des 2026 · Dow +0,43% ke 47.916,42; S&amp;P 500 +1,17% ke 6.974,08; Nasdaq +1,48% ke 23.448,50.</small></a>
     </div>
-    <p class="mkt-note">Angka indeks: IHSG sesi I 11 Des 2026, AS tutup 10 Des 2026. Bukan saran investasi.</p><section class="sec" id="utama">
+    <p class="mkt-note">Angka indeks: IHSG tutup 16 Des 2026, AS tutup 16 Des 2026. Diperbarui 17 Des 2026 · 04:31 WIB. Bukan saran investasi.</p><section class="sec" id="utama">
   <div class="wrap">
     <div class="sec-head rv">
       <div><span class="eyebrow">Headline</span><h2>Berita utama</h2></div>
       <a class="more" href="cryptoscope-1.html#portal">Semua berita →</a>
     </div>
                                                             <a class="break-main rv" href="cryptoscope-1.html#portal">
-        <img class="proc" src="images/2026-12-11/proc-zcash-vote-darurat-ironwood.png" alt="Pemungutan suara darurat Zcash ungkap perpecahan soal siapa kendalikan jaringan saat krisis" loading="eager">
+        <img class="proc" src="images/2026-12-17/pasar-komoditas-terbelah-perdagangan-247-platform-kripto.webp" alt="Pasar komoditas terbelah soal perdagangan 24/7 saat platform kripto makin merebut volume, perps minyak Brent dan WTI di Hyperliquid capai US$4,15 miliar dalam 30 hari: pelaku energi nilai pasar fisik belum siap, sementara CME dorong futures emas dan perak akhir pekan serta siapkan agunan tokenisasi" loading="eager">
         <div class="bm-body">
-          <span class="badge cat">Ethereum &amp; Altcoin</span>
-          <h3>Pemungutan suara darurat Zcash ungkap perpecahan soal siapa kendalikan jaringan saat krisis</h3>
-          <p>Dalam jajak pendapat 8 Desember, 99,9% bobot suara ZEC yang diberikan — 1.629.756 dari 1.631.969 ZEC — mendukung jeda bersyarat atas transaksi yang melibatkan Ironwood, pool privat Zcash, bila ada bukti kredibel bahwa kriptografi pool itu bisa dieksploitasi. Bila bukti itu muncul, tim teknis bisa merekomendasikan jeda dan menulis perangkat lunaknya, tetapi miner dan operator node-lah yang harus mengadopsi dan menegakkan aturan itu. Zcash Open Development Lab (ZODL) menyatakan akan mendukung jeda bila bukti kredibel muncul, namun membantah jajak pendapat itu berwenang atas respons insiden: menurut lab itu, tim teknis yang menilai bukti dan memutuskan rekomendasi, sementara miner dan bursa bertindak atas advis terkoordinasi. Perpecahan kewenangan ini sudah teruji Juni lalu, saat celah di Orchard — pool yang kemudian digantikan Ironwood — memaksa jeda darurat: node yang diperbarui mulai menolak transaksi Orchard pada 2 Juni di blok 3.363.426, dan transaksi dipulihkan lewat hard fork NU6.2 pada 3 Juni. Ironwood sendiri aktif sejak 28 Juli; bila jeda serupa diberlakukan, transfer masuk, keluar, dan di dalam Ironwood berhenti dikonfirmasi sampai ada perbaikan.</p>
-          <div class="meta"><b>CryptoSlate</b> · 11 Des 2026 · 11 Des 2026 · 12:30 WIB</div>
+          <span class="badge cat">Exchange &amp; Industri</span>
+          <h3>Pasar komoditas terbelah soal perdagangan 24/7 saat platform kripto makin merebut volume, perps minyak Brent dan WTI di Hyperliquid capai US$4,15 miliar dalam 30 hari: pelaku energi nilai pasar fisik belum siap, sementara CME dorong futures emas dan perak akhir pekan serta siapkan agunan tokenisasi</h3>
+          <p>Peserta diskusi meja bundar CFTC pada Selasa sepakat komoditas berpermintaan global dengan derivatif tunai dan pasar spot terkait bisa cocok diperdagangkan 24/7, tetapi terbelah soal kesiapan minyak mentah dan gas alam; American Petroleum Institute menilai pasar energi belum siap dalam jangka dekat atau menengah karena penilaian harga fisik masih terbatas hari kerja, sedangkan Jump Trading menyebut minyak mentah kepingan terbesar yang hilang dan Kalshi memperingatkan tidak semua pasar siap dari sisi permintaan, infrastruktur, dan manajemen risiko. Permintaan akhir pekan sudah terlihat di platform kripto, dengan perps Brent dan WTI mencatat volume gabungan US$4,15 miliar di Hyperliquid dalam 30 hari hingga 15 Desember dan rata-rata volume akhir pekan 60 hari masing-masing US$35,9 juta serta US$43,2 juta, sementara CME yang meluncurkan futures emas 1 ons pada Juli dan perak 100 ons pada September melihat volume akhir pekan hampir 20% dan lebih dari 30% volume harian tipikal; kontrak minyak 24/7 CME sempat ditangguhkan CFTC pada Juli lalu ditarik pada Oktober, dan usulan agunan tokenisasi pada November dinilai baru langkah awal untuk kebutuhan margin di luar jam perbankan.</p>
+          <div class="meta"><b>CryptoScope</b> · 17 Des 2026 · 17 Des 2026 · 04:19 WIB</div>
         </div>
       </a> </div>
 </section>
@@ -570,34 +578,34 @@ n></span>
       <a class="more" href="cryptoscope-1.html#portal">Semua berita →</a>
     </div>
     <div class="news-grid"><a class="news-card rv" href="cryptoscope-1.html#portal">
-        <div class="news-thumb"><img class="proc" src="images/2026-12-11/proc-kospi-anjlok-sidecar-pendanaan-ai-fed.png" alt="Kospi anjlok lebih dari 4% dan picu sidecar saat ketakutan pendanaan AI menular ke Asia" loading="lazy"><span class="badge cat">Ekonomi Global</span></div>
-        <div class="news-body"><h3>Kospi anjlok lebih dari 4% dan picu sidecar saat ketakutan pendanaan AI menular ke Asia</h3>
-        <p>Indeks Kospi Korea Selatan anjlok lebih dari 4% hingga tengah hari Jumat setelah ketakutan pendanaan AI dan kenaikan suku bunga The Fed menghantam investor. Bursa Korea mengaktifkan sidecar — jeda l…</p>
-        <div class="news-src"><b>BeInCrypto</b> · 11 Des 2026 · 11 Des 2026 · 11:31 WIB · <span style="color:var(--copper)">Baca di portal →</span></div></div>
+        <div class="news-thumb"><img class="proc" src="images/2026-12-17/anthropic-tolak-laporan-keamanan-ai-parlemen-inggris.webp" alt="Anthropic tolak dua kali serahkan laporan keamanan AI tanpa redaksi ke Parlemen Inggris, bahkan secara rahasia: materi yang disembunyikan disebut bisa mempercepat pengembang AI lain, perusahaan hanya menawarkan briefing pribadi soal versi publiknya" loading="lazy"><span class="badge cat">AI & Teknologi</span></div>
+        <div class="news-body"><h3>Anthropic tolak dua kali serahkan laporan keamanan AI tanpa redaksi ke Parlemen Inggris, bahkan secara rahasia: materi yang disembunyikan disebut bisa mempercepat pengembang AI lain, perusahaan hanya menawarkan briefing pribadi soal versi publiknya</h3>
+        <p>Anthropic menolak permintaan kedua Komite Bisnis, Inovasi, Sains, dan Perdagangan DPR Inggris untuk melihat salinan tanpa redaksi laporan independen soal kemampuan riset AI-nya, meski komite menawar…</p>
+        <div class="news-src"><b>CryptoScope</b> · 17 Des 2026 · 17 Des 2026 · 02:46 WIB · <span style="color:var(--copper)">Baca di portal →</span></div></div>
       </a><a class="news-card rv" href="cryptoscope-1.html#portal">
-        <div class="news-thumb"><img class="proc" src="images/2026-12-11/proc-anthropic-model-7-penyebaran-diam-diam.png" alt="Anthropic peringatkan model AI internalnya bisa menyebarkan diri sendiri tanpa terdeteksi" loading="lazy"><span class="badge cat">AI & Teknologi</span></div>
-        <div class="news-body"><h3>Anthropic peringatkan model AI internalnya bisa menyebarkan diri sendiri tanpa terdeteksi</h3>
-        <p>Anthropic memperingatkan dalam laporan risiko alignment pada Kamis bahwa pengaman yang ada mungkin tidak cukup untuk mencegah model AI internal terkuatnya, Model 7, menyebarkan versi tak terawasi da…</p>
-        <div class="news-src"><b>Cointelegraph</b> · 11 Des 2026 · 11 Des 2026 · 10:51 WIB · <span style="color:var(--copper)">Baca di portal →</span></div></div>
+        <div class="news-thumb"><img class="proc" src="images/2026-12-17/bitcoin-65-juta-terekspos-cacat-tanda-tangan-678-kunci-taproot.webp" alt="Hampir US$6,5 juta Bitcoin terekspos cacat tanda tangan yang tidak terdeteksi jaringan, 678 kunci Taproot menyumbang 98% dari total kripto berisiko: transaksi tetap valid meski perangkat lunak dompet membocorkan kunci privat pengendali sisa dana" loading="lazy"><span class="badge cat">Bitcoin</span></div>
+        <div class="news-body"><h3>Hampir US$6,5 juta Bitcoin terekspos cacat tanda tangan yang tidak terdeteksi jaringan, 678 kunci Taproot menyumbang 98% dari total kripto berisiko: transaksi tetap valid meski perangkat lunak dompet membocorkan kunci privat pengendali sisa dana</h3>
+        <p>Peneliti mengidentifikasi hampir US$6,5 juta Bitcoin yang terekspos cacat pembuatan tanda tangan digital, terikat pada hanya 678 kunci privat Taproot atau sekitar 98% dari total sekitar US$6,6 juta …</p>
+        <div class="news-src"><b>CryptoScope</b> · 17 Des 2026 · 17 Des 2026 · 02:40 WIB · <span style="color:var(--copper)">Baca di portal →</span></div></div>
       </a><a class="news-card rv" href="cryptoscope-1.html#portal">
-        <div class="news-thumb"><img class="proc" src="images/2026-12-11/proc-coinbase-kuantum-transfer-onchain-besar.png" alt="Rencana keamanan kuantum Bitcoin Coinbase bisa picu transfer on-chain besar dalam beberapa pekan" loading="lazy"><span class="badge cat">Bitcoin</span></div>
-        <div class="news-body"><h3>Rencana keamanan kuantum Bitcoin Coinbase bisa picu transfer on-chain besar dalam beberapa pekan</h3>
-        <p>Coinbase menargetkan penyelesaian pemindahan seluruh Bitcoin di cold storage ke kunci sekali pakai sekitar 19 Januari 2027, agar dana tidak lagi lama terikat pada public key yang sudah terungkap dan…</p>
-        <div class="news-src"><b>CryptoSlate</b> · 11 Des 2026 · 11 Des 2026 · 10:10 WIB · <span style="color:var(--copper)">Baca di portal →</span></div></div>
+        <div class="news-thumb"><img class="proc" src="images/2026-12-17/robinhood-ajukan-piagam-bank-trust-occ-kustodian-kripto.webp" alt="Robinhood ajukan piagam bank trust nasional ke OCC AS untuk kustodian kripto fidusia, bank baru berbasis New York itu juga akan melayani transaksi arahan nasabah: pengajuan 8 Desember belum disetujui dan tidak mengubah layanan perbankan lewat bank mitra saat ini" loading="lazy"><span class="badge cat">Regulasi & Kebijakan</span></div>
+        <div class="news-body"><h3>Robinhood ajukan piagam bank trust nasional ke OCC AS untuk kustodian kripto fidusia, bank baru berbasis New York itu juga akan melayani transaksi arahan nasabah: pengajuan 8 Desember belum disetujui dan tidak mengubah layanan perbankan lewat bank mitra saat ini</h3>
+        <p>Robinhood Markets mengajukan pembentukan Robinhood National Trust Bank kepada Office of the Comptroller of the Currency (OCC) pada 8 Desember, meminta piagam bank federal dengan kewenangan trust pen…</p>
+        <div class="news-src"><b>CryptoScope</b> · 17 Des 2026 · 17 Des 2026 · 02:21 WIB · <span style="color:var(--copper)">Baca di portal →</span></div></div>
       </a><a class="news-card rv" href="cryptoscope-1.html#portal">
-        <div class="news-thumb"><img class="proc" src="images/2026-12-11/proc-coinbase-staking-bukan-sekuritas.png" alt="Hakim Washington putuskan staking Coinbase bukan sekuritas, akhiri sengketa 3,5 tahun" loading="lazy"><span class="badge cat">Regulasi & Kebijakan</span></div>
-        <div class="news-body"><h3>Hakim Washington putuskan staking Coinbase bukan sekuritas, akhiri sengketa 3,5 tahun</h3>
-        <p>Hakim administratif negara bagian Washington memutuskan layanan staking Coinbase bukan sekuritas di bawah hukum negara bagian, mengakhiri sengketa yang berjalan sejak Juni 2023. Putusan 10 Desember …</p>
-        <div class="news-src"><b>CryptoBriefing</b> · 11 Des 2026 · 11 Des 2026 · 10:04 WIB · <span style="color:var(--copper)">Baca di portal →</span></div></div>
+        <div class="news-thumb"><img class="proc" src="images/2026-12-17/kenaikan-tiga-bank-sentral-pertama-sejarah-bitcoin-emas.webp" alt="Emas dan Bitcoin hadapi potensi kenaikan suku bunga tiga bank sentral pertama yang tercatat dalam sejarah pada Kamis, Bank of England jadi penentu rekor: ECB dan Bank of Japan hampir pasti naik, sementara ekonom terbelah 30 berbanding 17 soal London" loading="lazy"><span class="badge cat">Ekonomi Global</span></div>
+        <div class="news-body"><h3>Emas dan Bitcoin hadapi potensi kenaikan suku bunga tiga bank sentral pertama yang tercatat dalam sejarah pada Kamis, Bank of England jadi penentu rekor: ECB dan Bank of Japan hampir pasti naik, sementara ekonom terbelah 30 berbanding 17 soal London</h3>
+        <p>Bank of England, Bank Sentral Eropa (ECB), dan Bank of Japan (BoJ) diperkirakan menaikkan suku bunga dalam rentang 15 jam mulai Kamis malam WIB, yang bila ketiganya terjadi akan menjadi kenaikan tig…</p>
+        <div class="news-src"><b>CryptoScope</b> · 17 Des 2026 · 17 Des 2026 · 02:09 WIB · <span style="color:var(--copper)">Baca di portal →</span></div></div>
       </a><section class="sec" id="tentang">
   <div class="wrap">
     <div class="sec-head rv">
       <div><span class="eyebrow">Tentang Kami</span><h2>Media crypto yang mengutamakan fakta</h2></div>
     </div>
-    <p class="about-lead rv">CryptoScope adalah media berita dan edukasi cryptocurrency berbahasa Indonesia. Kami merangkum perkembangan Bitcoin, altcoin, Web3, dan pasar global — lalu menyajikannya dalam bahasa Indonesia yang jelas, dengan sumber yang selalu dicantumkan dan fakta yang bisa diverifikasi.</p>
+    <p class="about-lead rv">CryptoScope adalah media informasi dan edukasi yang berfokus pada perkembangan cryptocurrency, teknologi blockchain, aset digital, dan ekonomi global.<br><br>Kami menghadirkan berita, analisis, serta informasi terkini mengenai Bitcoin, altcoin, pasar kripto, regulasi aset digital, perkembangan industri Web3, hingga dinamika geopolitik yang memengaruhi pasar keuangan global — diperbarui 24 jam, pagi, sore, atau tengah malam.<br><br>Melalui pemberitaan yang mengutamakan fakta, sumber informasi yang jelas, dan konteks yang relevan, CryptoScope berupaya membantu pembaca memahami perkembangan industri aset digital secara lebih objektif.<br><br>Kami percaya bahwa informasi yang akurat dan transparan merupakan fondasi penting dalam memahami dunia cryptocurrency yang terus berkembang.<br><br>CryptoScope independen dan tidak terafiliasi dengan bursa, proyek, atau token mana pun. Seluruh konten bersifat informatif dan edukatif, bukan saran investasi.<br><br><b>CryptoScope — Memahami Pasar, Mengikuti Perubahan.</b></p>
     <div class="about-grid">
       <div class="princ rv"><span class="num">PRINSIP 01</span><h3>Akurat &amp; Terverifikasi</h3><p>Setiap berita dicek ke sumber aslinya sebelum tayang. Tanpa rumor tanpa sumber, tanpa angka yang dikarang.</p></div>
-      <div class="princ rv"><span class="num">PRINSIP 02</span><h3>Sumber Transparan</h3><p>Nama media sumber dan tautan artikel asli selalu dicantumkan di setiap berita, supaya pembaca bisa memeriksa sendiri kebenarannya.</p></div>
+      <div class="princ rv"><span class="num">PRINSIP 02</span><h3>Sumber Transparan</h3><p>Tautan artikel asli selalu dicantumkan di setiap berita, supaya pembaca bisa memeriksa sendiri kebenarannya.</p></div>
       <div class="princ rv"><span class="num">PRINSIP 03</span><h3>Update 24 Jam</h3><p>Berita baru masuk ke portal begitu terbit — pagi, sore, atau tengah malam. Tidak menunggu besok.</p></div>
       <div class="princ rv"><span class="num">PRINSIP 04</span><h3>Independen</h3><p>CryptoScope independen dan tidak terafiliasi dengan bursa, proyek, atau token mana pun. Analisis kami bukan saran investasi.</p></div>
     </div>
@@ -637,13 +645,13 @@ n></span>
         <h4>Kontak</h4>
         <a href="mailto:cryptoscope.media@gmail.com">cryptoscope.media@gmail.com</a>
         <a href="https://www.instagram.com/cry_ptoscope/" target="_blank" rel="noopener">Instagram @cry_ptoscope</a>
-        <a href="https://www.tiktok.com/@crypto_.scope" target="_blank" rel="noopener">TikTok @crypto_.scope</a>
+        <a href="https://www.tiktok.com/@crypto_.scope" target="_blank" rel="noopener">TikTok @crypto_.scope</a> &nbsp;·&nbsp; <a href="https://t.me/cry_ptscope" target="_blank" rel="noopener">Telegram @cry_ptscope</a>
         <a href="cryptoscope-1.html">Beranda Berita</a>
-        <a href="https://cryptoscope-id.web.app/">cryptoscope-id.web.app</a>
+        <a href="https://cryptoscope.cv/">cryptoscope-id.web.app</a>
       </div>
     </div>
     <div class="disclaimer">
-      <b>Disclaimer:</b> Seluruh konten di CryptoScope bersifat informatif dan edukatif, <b>bukan saran investasi</b> dan bukan prediksi harga. Cryptocurrency adalah aset berisiko tinggi — lakukan riset mandiri (DYOR) sebelum mengambil keputusan finansial. Harga pasar ditampilkan dari CoinGecko dan dapat berubah sewaktu-waktu. © 2026 CryptoScope.
+      <b>Disclaimer:</b> Seluruh konten di CryptoScope bersifat informatif dan edukatif, <b>bukan saran investasi</b> dan bukan prediksi harga. Cryptocurrency adalah aset berisiko tinggi — lakukan riset mandiri (DYOR) sebelum mengambil keputusan finansial. Harga pasar ditampilkan dari data pasar dan dapat berubah sewaktu-waktu. © 2026 CryptoScope.
     </div>
   </div>
 </footer>
@@ -681,13 +689,13 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
   window.addEventListener('resize',function(){size();});
   document.addEventListener('visibilitychange',function(){if(document.hidden){cancelAnimationFrame(raf);}else{raf=requestAnimationFrame(step);}});
 })();
-/* Harga live CoinGecko (fallback = angka terverifikasi 10 Des 2026 · 20:38 WIB).
+/* Harga live data pasar (fallback = angka terverifikasi 15 Des 2026 · 05:55 WIB).
    Pola portal: timeout AbortController, semua fetch jalan paralel saat
    halaman dibuka, retry 1x untuk /global. Kalau fetch gagal, label
    berubah jadi "offline" — harga fallback tetap tampil sebagai data terakhir
    yang terverifikasi, tidak pernah diklaim live. */
 (function(){
-  var FALLBACK_STAMP="10 Des 2026 · 20:38 WIB";
+  var FALLBACK_STAMP="15 Des 2026 · 05:55 WIB";
   function fmt(n,d){return n.toLocaleString('id-ID',{minimumFractionDigits:d===0?0:2,maximumFractionDigits:d===0?0:2});}
   function set(id,txt){var el=document.getElementById(id);if(el)el.textContent=txt;}
   function chg(id,v){var el=document.getElementById(id);if(!el)return;
@@ -699,12 +707,12 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
     var s3=document.querySelector('.cf3 small');if(s3)s3.textContent='Solana · offline';
     var h=document.querySelector('#market h2');if(h)h.textContent='Harga crypto, offline';
     var note=document.querySelector('.mkt-note');
-    if(note)note.textContent='Offline — menampilkan harga terakhir yang terverifikasi pada '+FALLBACK_STAMP+'. Harga akan diperbarui otomatis saat CoinGecko kembali terjangkau. Sumber harga: CoinGecko API (tanpa kunci).';
+    if(note)note.textContent='Offline — menampilkan harga terakhir yang terverifikasi pada '+FALLBACK_STAMP+'. Harga akan diperbarui otomatis saat data pasar kembali terjangkau. Sumber harga: data pasar API (tanpa kunci).';
   }
   function markLive(when){
     var h=document.querySelector('#market h2');if(h)h.textContent='Harga crypto, live';
     var note=document.querySelector('.mkt-note');
-    if(note)note.textContent='Live · data per '+new Intl.DateTimeFormat('id-ID',{hour:'2-digit',minute:'2-digit'}).format(when||new Date())+' WIB · Sumber harga: CoinGecko API (tanpa kunci).';
+    if(note)note.textContent='Live · data per '+new Intl.DateTimeFormat('id-ID',{hour:'2-digit',minute:'2-digit'}).format(when||new Date())+' WIB · Sumber harga: data pasar API (tanpa kunci).';
   }
   /* Kompatibilitas browser lama (temuan audit 1): AbortController tidak ada di
      Chrome <66 / Safari <11.1 — tanpa guard, fetchJSON throw sinkron dan
@@ -777,9 +785,9 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
 </script>
 <script>
 /* --- Homepage CoinViewCenter 26 Nov 2026: panel top coin, kartu kategori,
-   tabel harga live (CoinGecko, tanpa kunci). Semua angka dari API live;
+   tabel harga live (data pasar, tanpa kunci). Semua angka dari API live;
    kalau API gagal, tampil pesan jujur — tidak pernah angka karangan.
-   Panggilan CoinGecko: semua langsung jalan paralel saat halaman dibuka
+   Panggilan data pasar: semua langsung jalan paralel saat halaman dibuka
    (harga, /global, tabel+panel berbagi SATU panggilan coins/markets,
    cache 60 dtk; trending terpisah) — tanpa jeda buatan, supaya first
    paint tidak tertahan. Hero ikut disamakan ke snapshot markets. --- */
@@ -823,7 +831,7 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
 
   /* ---- Panel: Trending / Top Gainers / Top Losers ---- */
   /* Ikon koin: lokal dulu (images/coins/<id>.png — di-host sendiri, selalu
-     tampil), gagal -> CDN CoinGecko, gagal lagi -> huruf simbol. */
+     tampil), gagal -> CDN data pasar, gagal lagi -> huruf simbol. */
   function coinImg(c,cls){
     var sym=esc((c.symbol||'?').toUpperCase());
     var cdn=c.image||c.small||c.thumb||'';
@@ -853,7 +861,7 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
      sama dengan tabel/panel (temuan bio-link 6 Des 2026): simple/price
      (cepat) mengisi hero dulu, lalu markets (lambat) menimpa dengan nilai
      yang sama dengan tabel — jadi di akhir semua panel menunjukkan satu
-     snapshot. Trending tetap memakai /search/trending (harga CoinGecko
+     snapshot. Trending tetap memakai /search/trending (harga data pasar
      untuk trending memang tertunda di sisi mereka) dan tidak bisa disatukan
      tanpa menghilangkan panelnya. */
   function syncHero(list){
@@ -874,7 +882,7 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
     hero('priceSol','chgSol','chipSol',byId.solana,2);
     var h=document.querySelector('#market h2');if(h)h.textContent='Harga crypto, live';
     var note=document.querySelector('.mkt-note');
-    if(note)note.textContent='Live \u00b7 data per '+new Intl.DateTimeFormat('id-ID',{hour:'2-digit',minute:'2-digit'}).format(new Date())+' WIB \u00b7 Sumber harga: CoinGecko API (tanpa kunci).';
+    if(note)note.textContent='Live \u00b7 data per '+new Intl.DateTimeFormat('id-ID',{hour:'2-digit',minute:'2-digit'}).format(new Date())+' WIB \u00b7 Sumber harga: data pasar API (tanpa kunci).';
   }
 
   function loadPanels(){
@@ -890,7 +898,7 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
         fillPanel('[data-panel="losers"]',asc.slice(0,3),'Data tidak tersedia.');
         syncHero(list);
       })
-      .catch(function(){fillPanel('[data-panel="gainers"]',null,'Data tidak tersedia — CoinGecko tidak terjangkau.');fillPanel('[data-panel="losers"]',null,'Data tidak tersedia — CoinGecko tidak terjangkau.');});
+      .catch(function(){fillPanel('[data-panel="gainers"]',null,'Data tidak tersedia — data pasar tidak terjangkau.');fillPanel('[data-panel="losers"]',null,'Data tidak tersedia — data pasar tidak terjangkau.');});
     /* Trending: SATU panggilan — data.price (USD) + data.price_change_percentage_24h.usd
        + thumb sudah ada di respons /search/trending. */
     fetchJSON('https://api.coingecko.com/api/v3/search/trending',8000).then(function(t){
@@ -902,7 +910,7 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
           image:it.small||it.thumb||''};
       });
       fillPanel('[data-panel="trending"]',list,'Data trending tidak tersedia.');
-    }).catch(function(){fillPanel('[data-panel="trending"]',null,'Data trending tidak tersedia — CoinGecko tidak terjangkau.');});
+    }).catch(function(){fillPanel('[data-panel="trending"]',null,'Data trending tidak tersedia — data pasar tidak terjangkau.');});
   }
   loadPanels();
 
@@ -985,7 +993,7 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
       drawSpark(cv,prices,cv.getAttribute('data-up')==='1');
     });
     var st=document.getElementById('tableStamp');
-    if(st)st.textContent='Live · data per '+new Intl.DateTimeFormat('id-ID',{hour:'2-digit',minute:'2-digit'}).format(new Date(tbl.stamp[tbl.view]||Date.now()))+' WIB · Sumber: CoinGecko API (tanpa kunci). Menampilkan 100 koin teratas berdasarkan kapitalisasi pasar. Harga dapat berubah sewaktu-waktu; bukan saran investasi.';
+    if(st)st.textContent='Live · data per '+new Intl.DateTimeFormat('id-ID',{hour:'2-digit',minute:'2-digit'}).format(new Date(tbl.stamp[tbl.view]||Date.now()))+' WIB · Sumber: data pasar API (tanpa kunci). Menampilkan 100 koin teratas berdasarkan kapitalisasi pasar. Harga dapat berubah sewaktu-waktu; bukan saran investasi.';
   }
   function loadTable(retry){
     /* Cache per tampilan: fetch 100 koin SEKALI, paginasi/baris dihitung lokal
@@ -994,7 +1002,7 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
     if(tbl.cache[tbl.view]){renderTableRows();renderPagination();return;}
     if(tbl.loading)return;tbl.loading=true;
     var body=document.getElementById('marketTableBody');if(!body){tbl.loading=false;return;}
-    body.innerHTML='<tr><td colspan="9" class="tbl-empty">Memuat harga live dari CoinGecko…</td></tr>';
+    body.innerHTML='<tr><td colspan="9" class="tbl-empty">Memuat harga live dari data pasar…</td></tr>';
     var p;
     if(tbl.view==='all'){p=getMarketsAll();}
     else{var cat=CAT_PARAM[tbl.view]||'';var url='https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=1h,24h,7d'+(cat?'&category='+cat:'');p=fetchJSON(url,12000);}
@@ -1007,11 +1015,11 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
       syncHero(list);
     }).catch(function(){
       if(retry!==false){
-        if(body)body.innerHTML='<tr><td colspan="9" class="tbl-empty">CoinGecko sedang sibuk (batas permintaan) — mencoba lagi sebentar…</td></tr>';
+        if(body)body.innerHTML='<tr><td colspan="9" class="tbl-empty">data pasar sedang sibuk (batas permintaan) — mencoba lagi sebentar…</td></tr>';
         setTimeout(function(){tbl.loading=false;loadTable(false);},4000);
         return;
       }
-      if(body)body.innerHTML='<tr><td colspan="9" class="tbl-empty">Harga tidak dapat dimuat — CoinGecko tidak terjangkau (mungkin batas permintaan). Coba muat ulang halaman.</td></tr>';
+      if(body)body.innerHTML='<tr><td colspan="9" class="tbl-empty">Harga tidak dapat dimuat — data pasar tidak terjangkau (mungkin batas permintaan). Coba muat ulang halaman.</td></tr>';
     }).finally(function(){tbl.loading=false;renderPagination();});
   }
   document.querySelectorAll('.tbl-tab').forEach(function(b){
@@ -1030,10 +1038,10 @@ var tt=document.getElementById('tickerTrack');tt.innerHTML+=tt.innerHTML;
   setTimeout(function(){
     document.querySelectorAll('[data-panel]').forEach(function(box){
       var e=box.querySelector('.tp-empty');
-      if(e&&e.textContent.indexOf('Memuat')===0)e.textContent='Data tidak tersedia — CoinGecko tidak terjangkau.';
+      if(e&&e.textContent.indexOf('Memuat')===0)e.textContent='Data tidak tersedia — data pasar tidak terjangkau.';
     });
     var tb=document.getElementById('marketTableBody');
-    if(tb){var te=tb.querySelector('.tbl-empty');if(te&&te.textContent.indexOf('Memuat harga live')===0)te.textContent='Harga tidak dapat dimuat — CoinGecko tidak terjangkau (mungkin batas permintaan). Coba muat ulang halaman.';}
+    if(tb){var te=tb.querySelector('.tbl-empty');if(te&&te.textContent.indexOf('Memuat harga live')===0)te.textContent='Harga tidak dapat dimuat — data pasar tidak terjangkau (mungkin batas permintaan). Coba muat ulang halaman.';}
   },35000);
 })();
 </script>
@@ -1111,7 +1119,7 @@ function updateCard(card, item) {
     bd.className = "badge cat" + ((item.cat === "bitcoin" || item.cat === "crypto") ? " orange" : "");
   }
   var src = card.querySelector(".news-src");
-  if (src) src.innerHTML = "<b>" + esc(item.source || "") + "</b> · " + esc(pubTime(item)) + ' · <span style="color:var(--copper)">Baca di portal →</span>';
+  if (src) src.innerHTML = "<b>" + "CryptoScope" + "</b> · " + esc(pubTime(item)) + ' · <span style="color:var(--copper)">Baca di portal →</span>';
   if (item.img || item.title !== oldTitle) setThumb(card.querySelector(".news-thumb"), item);
 }
 
@@ -1127,7 +1135,7 @@ function updateBreakMain(el, item) {
   var p = el.querySelector("p");
   if (p) p.textContent = item.summary || "";
   var m = el.querySelector(".meta");
-  if (m) m.innerHTML = "<b>" + esc(item.source || "") + "</b> · " + esc(pubTime(item));
+  if (m) m.innerHTML = "<b>" + "CryptoScope" + "</b> · " + esc(pubTime(item));
 }
 
 function updateBreakItem(el, item) {
@@ -1137,7 +1145,7 @@ function updateBreakItem(el, item) {
   var h = el.querySelector("h4");
   if (h) h.textContent = item.title || "";
   var m = el.querySelector(".meta");
-  if (m) m.innerHTML = "<b>" + esc(item.source || "") + "</b> · " + esc(pubTime(item));
+  if (m) m.innerHTML = "<b>" + "CryptoScope" + "</b> · " + esc(pubTime(item));
 }
 
 /* Pembagian slot homepage (deterministik, tanpa tumpang tindih):
@@ -1180,7 +1188,7 @@ function updateUtama(el, item) {
   var p = el.querySelector("p");
   if (p) p.textContent = item.summary || "";
   var m = el.querySelector(".meta");
-  if (m) m.innerHTML = "<b>" + esc(item.source || "") + "</b> · " + esc(pubTime(item));
+  if (m) m.innerHTML = "<b>" + "CryptoScope" + "</b> · " + esc(pubTime(item));
   var bd = el.querySelector(".badge");
   if (bd) {
     bd.textContent = CAT_LABEL[item.cat] || "Crypto";
@@ -1221,5 +1229,6 @@ try {
   console.warn("Berita landing tidak dapat dimuat:", e);
 }
 </script>
+<script type="module" src="./push.js"></script>
 </body>
 </html>
